@@ -11,7 +11,7 @@ It is built as a full-stack project with a React frontend and a Spring Boot back
 
 ## Project Preview
 
-![Linklytics live preview](https://roaring-rugelach-7c8ec0.netlify.app/images/img2.png)
+![Linklytics live preview](url-shortener-frontend/public/images/img2.png)
 
 ## Key Features
 
