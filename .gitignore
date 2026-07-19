@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Frontend
+url-shortener-frontend/node_modules/
+url-shortener-frontend/dist/
+url-shortener-frontend/.vite/
+
+# Backend
+url-shortener-sb/target/
+url-shortener-sb/.classpath
+url-shortener-sb/.project
+url-shortener-sb/.settings/
+
+# Environment files
+.env
+.env.*
